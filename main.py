@@ -1,1 +1,0 @@
-print("Los ejercicios están en las otras ramas. Eso es lo que entendí con las instrucciones.")
