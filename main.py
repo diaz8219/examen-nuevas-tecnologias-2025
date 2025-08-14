@@ -7,3 +7,6 @@ for i in range(5):
 frutas.sort()
 
 print(f"Lista de frutas: {frutas}")
+
+with open("frutas.txt", "w") as txt:
+    txt.write((str)(frutas))
