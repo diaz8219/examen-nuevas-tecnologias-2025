@@ -1,5 +1,3 @@
-# Pedir 4 numeros separados por comas, Crear tupla y mostrar promedio, valor maximo y minimo
-
 numInput = input("Ingrese 4 numeros separados por comas: ")
 
 listNum = numInput.split(",")
